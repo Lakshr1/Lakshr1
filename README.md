@@ -4,7 +4,7 @@
 <p align="center">
   <a href="mailto:raolakshrajsingh@gmail.com">raolakshrajsingh@gmail.com</a> &nbsp;·&nbsp;
   Remote (4+ hrs US Overlap) &nbsp;·&nbsp;
-  <a href="https://apps.apple.com">RideABit (App Store & Play Store)</a>
+  <a href="https://apps.apple.com/in/app/rideabit/id6751160520">RideABit (App Store & Play Store)</a>
 </p>
 
 ---
