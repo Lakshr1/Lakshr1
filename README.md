@@ -1,59 +1,50 @@
-<h1 align="center">Hi 👋, I'm Lakshraj</h1>
-<h3 align="center">Data Scientist | AI/ML/DS Enthusiast | Cloud-Native Developer</h3>
+<h1 align="center">Lakshraj Singh Rao</h1>
+<h3 align="center">Software & AI Systems Engineer | Backend Architecture · Distributed Systems · Production GenAI</h3>
 
-
----
-
-### 👨‍💻 About Me
-
-🚀 I'm a Data Scientist and AI/ML Engineer with hands-on experience in:
-- Fine-tuning and deploying LLMs with **RLHF/SFT**
-- Building real-time AI solutions on **AWS**
-- Developing chatbots, financial safety tools, and scalable ML systems  
-- Optimizing cloud infrastructure for **cost-efficiency and performance**
-<!--
-🔭 Currently working on: [LLM Integration for Financial Services](https://github.com/Lakshr1/LLM-Integration-for-Financial-Services)  -->
-
-🔭 Live Project: [Automated Plant Pathology via Deep Convolutional Neural Networks](https://plant-disease-detection-lakshr1.streamlit.app/)
-📫 Reach me at: **raolakshrajsingh@gmail.com**
+<p align="center">
+  <a href="mailto:raolakshrajsingh@gmail.com">raolakshrajsingh@gmail.com</a> &nbsp;·&nbsp;
+  Remote (4+ hrs US Overlap) &nbsp;·&nbsp;
+  <a href="https://apps.apple.com">RideABit (App Store & Play Store)</a>
+</p>
 
 ---
 
-### 🧰 Languages and Tools
+### Engineering Focus
+
+I design and ship high-reliability backend services, distributed data pipelines, and production AI systems—owning architecture from schema design to cloud deployment.
+
+- **Backend & Distributed Systems:** Building scalable REST & GraphQL APIs in **Node.js, TypeScript, and Python (FastAPI)** backed by transactional **PostgreSQL & MySQL** architectures (atomic locking, indexing, multi-tenant RLS).
+- **Production GenAI & Agentic Workflows:** Fine-tuning LLMs (**SFT / LoRA**) and deploying multi-agent orchestration (**MCP, LangGraph, CrewAI**) and low-latency RAG systems.
+- **Cloud & Event-Driven Infrastructure:** Architecting fault-tolerant microservices and automated pipelines on **AWS (EC2, Lambda, Step Functions, SQS, RDS, S3)**, **GCP (Vertex AI)**, **Docker**, and **Kubernetes**.
+- **Product Ownership:** Founding Software Engineer behind **RideABit** (5,000+ users across iOS & Android), previously shipping production AI and API systems with US-based engineering teams at **Turing**.
+
+---
+
+### Core Stack
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> 
-  <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/aws/aws-original-wordmark.svg" alt="aws" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain-wordmark.svg" alt="kubernetes" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> 
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="36" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="36" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="36" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="36" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/graphql/graphql-plain.svg" alt="GraphQL" width="36" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="36" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" alt="MySQL" width="36" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="36" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="AWS" width="36" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="36" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes" width="36" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pytorch/pytorch-original.svg" alt="PyTorch" width="36" height="36" />&nbsp;&nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" alt="Git" width="36" height="36" />
 </p>
 
 ---
 
-### 🌐 Connect with Me
+### Selected Systems
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/lakshrajr" target="blank">
-    <img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" />
-  </a>
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p>
-  <img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=lakshr1&show_icons=true&locale=en&layout=compact" alt="lakshr1" />
-</p>
-
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=lakshr1&show_icons=true&locale=en" alt="lakshr1" /></p>
-
----
-
-_“Building smarter systems with scalable AI.”_
+| System | Focus | Stack |
+| :--- | :--- | :--- |
+| **[Food-Delivery-JS](https://github.com/Lakshr1/Food-Delivery-JS)** | On-demand order orchestration, idempotent webhooks & GraphQL/REST API | `Node.js` `TypeScript` `MySQL` `GraphQL` `Docker` |
+| **[EcoRide](https://github.com/Lakshr1/EcoRide)** | Concurrent ride-matching, route discovery & transactional seat locking | `Node.js` `TypeScript` `PostgreSQL` `AWS` |
+| **[Vertex-AI-Agent](https://github.com/Lakshr1/Vertex-AI-Agent)** | Autonomous enterprise knowledge & tool-execution agent | `Python` `Google ADK` `Gemini` `Vertex AI` |
+| **[Enterprise-RAG-Pipeline](https://github.com/Lakshr1/Enterprise-RAG-Pipeline-with-ChromaDB-Groq-LangChain)** | Modular multi-format ingestion, MMR re-ranking & LoRA fine-tuning | `Python` `LangChain` `ChromaDB` `FastAPI` |
